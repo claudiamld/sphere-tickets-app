@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+.expo-shared/
+*.lock
+package-lock.json
+yarn.lock
+coverage/
